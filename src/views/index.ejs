@@ -314,6 +314,26 @@
       </div>
     </div>
 
+    <!-- BANNER UNIFICADO DE TELEGRAM -->
+    <div class="mt-8 p-5 rounded-2xl bg-gradient-to-r from-sky-950/70 via-slate-900 to-slate-900 border border-sky-500/30 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xl">
+      <div class="flex items-center gap-4 text-left">
+        <div class="w-12 h-12 rounded-2xl bg-sky-500/20 text-sky-400 flex items-center justify-center font-bold text-2xl shrink-0 border border-sky-500/30">
+          ✈️
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h4 class="text-sm font-bold text-white">Canal Oficial Telegram AppzPlay</h4>
+            <span class="text-[10px] bg-sky-500/20 text-sky-400 border border-sky-500/30 px-2 py-0.5 rounded-full font-bold">Oficial</span>
+          </div>
+          <p class="text-xs text-slate-300 mt-0.5">Recibe en tu celular las alertas diarias del Dólar TRM, fechas de la Prima y novedades del Salario Mínimo en Colombia.</p>
+        </div>
+      </div>
+      <a href="https://t.me/+hLULrDoazSwzNWNh" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold text-xs shrink-0 transition-all shadow-lg shadow-sky-600/30 flex items-center gap-2 hover:scale-105">
+        <span>Unirme a Telegram</span>
+        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+      </a>
+    </div>
+
   </div>
 
 </main>
@@ -423,11 +443,22 @@
     document.getElementById('res-liq-vacaciones').textContent = SalarioEngine.formatCOP(res.vacaciones);
   }
 
+  function formatTextoIA(texto) {
+    if (!texto) return '';
+    return texto
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/\*\*(.*?)\*\*/g, '<strong class="text-emerald-400 font-bold">$1</strong>')
+      .replace(/\n\n/g, '<br><br>')
+      .replace(/\n/g, '<br>');
+  }
+
   function consultarIA() {
     const q = document.getElementById('input-pregunta-ia').value;
     const res = SalarioEngine.consultarAsesorIA(q);
     document.getElementById('ia-articulo').textContent = res.articulo || 'Norma Laboral CST';
-    document.getElementById('ia-texto-respuesta').textContent = res.respuesta;
+    document.getElementById('ia-texto-respuesta').innerHTML = formatTextoIA(res.respuesta);
   }
 
   function preguntarRapido(texto) {
