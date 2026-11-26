@@ -1,0 +1,80 @@
+<%- include('../partials/header') %>
+
+<article class="max-w-4xl mx-auto px-4 py-12">
+  <div class="mb-8">
+    <a href="/#guias" class="text-xs font-bold text-cyan-400 hover:underline flex items-center gap-1.5 mb-3">
+      <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Volver a Guías Laborales
+    </a>
+    <span class="text-xs font-bold text-cyan-400 bg-cyan-500/10 border border-cyan-500/30 px-3 py-1 rounded-full uppercase">
+      Terminación Contractual
+    </span>
+    <h1 class="text-3xl sm:text-5xl font-black text-white mt-4 leading-tight">
+      Liquidación laboral por despido en Colombia: Con justa y sin justa causa
+    </h1>
+    <div class="flex items-center gap-4 text-xs text-slate-400 mt-4 pb-6 border-b border-white/10">
+      <span>Actualizado: Noviembre 2026</span>
+      <span>•</span>
+      <span>Lectura: 5 min</span>
+      <span>•</span>
+      <span>Código Sustantivo del Trabajo (Art. 64 y 65)</span>
+    </div>
+  </div>
+
+  <div class="glass-card rounded-3xl p-8 sm:p-12 space-y-8 text-slate-300 text-sm sm:text-base leading-relaxed">
+    
+    <section class="space-y-3">
+      <h2 class="text-2xl font-bold text-white">1. Conceptos obligatorios en cualquier liquidación</h2>
+      <p>
+        Sin importar si el contrato finaliza por renuncia voluntaria, mutuo acuerdo o despido, el empleador está obligado a pagar los derechos laborales causados hasta el último día trabajado:
+      </p>
+      <ul class="list-disc pl-5 space-y-1.5 text-slate-300">
+        <li><strong>Salarios pendientes:</strong> Días laborados del mes que aún no se hayan cancelado.</li>
+        <li><strong>Cesantías proporcionales:</strong> 1 mes de sueldo por año laborado (Base + Auxilio) × Días ÷ 360.</li>
+        <li><strong>Intereses sobre cesantías:</strong> 12% anual del valor proporcional de las cesantías.</li>
+        <li><strong>Prima de servicios proporcional:</strong> Lo correspondiente al semestre en curso.</li>
+        <li><strong>Compensación de vacaciones:</strong> 15 días hábiles remunerados por año laborado que no se hayan disfrutado (Base sin auxilio) × Días ÷ 720.</li>
+      </ul>
+    </section>
+
+    <section class="space-y-3">
+      <h2 class="text-2xl font-bold text-white">2. Indemnización por despido SIN justa causa</h2>
+      <p>
+        Si la empresa decide terminar el contrato sin que exista una de las faltas graves tipificadas en el artículo 62 del CST, debe pagar una indemnización económica adicional según la modalidad del contrato:
+      </p>
+      
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-4">
+        <div class="p-4 rounded-2xl bg-slate-900 border border-white/10">
+          <h4 class="font-bold text-white text-base">Contrato a Término Fijo</h4>
+          <p class="text-xs text-slate-400 mt-2">
+            La indemnización corresponde al valor de los salarios que falten para cumplir el plazo estipulado en el contrato original o su prórroga.
+          </p>
+        </div>
+        <div class="p-4 rounded-2xl bg-slate-900 border border-white/10">
+          <h4 class="font-bold text-white text-base">Contrato a Término Indefinido</h4>
+          <p class="text-xs text-slate-400 mt-2">
+            Si gana menos de 10 SMMLV: 30 días de salario por el primer año y 20 días adicionales por cada año siguiente o fracción proporcional.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="space-y-3">
+      <h2 class="text-2xl font-bold text-white">3. Plazo para el pago de la liquidación final</h2>
+      <p>
+        Aunque la ley colombiana no fija un número exacto de días calendario como "gracia", la jurisprudencia de la Corte Suprema de Justicia establece que el pago debe hacerse de forma <strong>inmediata al terminar el contrato</strong> o en el siguiente ciclo de nómina ordinario si existen liquidaciones complejas de comisiones o viáticos.
+      </p>
+    </section>
+
+    <div class="mt-8 p-6 rounded-2xl bg-cyan-500/10 border border-cyan-500/30 text-center">
+      <h3 class="text-lg font-bold text-white">Simula tu liquidación completa ahora</h3>
+      <p class="text-slate-300 text-xs mt-1 mb-4">Ingresa tu salario y los días trabajados para conocer el total a recibir.</p>
+      <a href="/liquidacion" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-bold text-xs transition-all shadow-lg shadow-cyan-500/20">
+        <span>Ir a la Calculadora de Liquidación</span>
+        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
+    </div>
+
+  </div>
+</article>
+
+<%- include('../partials/footer') %>

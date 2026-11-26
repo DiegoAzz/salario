@@ -1,0 +1,25 @@
+{
+  "name": "salario-appzplay",
+  "version": "1.0.0",
+  "description": "Calculadora laboral oficial de Colombia: Salario Neto, Prima Navideña, Liquidación de Contrato y Cesantías.",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "salario colombia",
+    "calcular prima",
+    "prima navidad",
+    "liquidacion laboral",
+    "cesantias",
+    "salario neto colombia"
+  ],
+  "author": "AppzPlay",
+  "license": "MIT",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.2"
+  }
+}

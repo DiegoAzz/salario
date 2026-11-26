@@ -1,0 +1,81 @@
+<%- include('../partials/header') %>
+
+<article class="max-w-4xl mx-auto px-4 py-12">
+  <div class="mb-8">
+    <a href="/#guias" class="text-xs font-bold text-emerald-400 hover:underline flex items-center gap-1.5 mb-3">
+      <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Volver a Guías Laborales
+    </a>
+    <span class="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 rounded-full uppercase">
+      Prestaciones Sociales
+    </span>
+    <h1 class="text-3xl sm:text-5xl font-black text-white mt-4 leading-tight">
+      ¿Cómo se calcula la Prima de Navidad en Colombia? Fechas, fórmulas y sanciones
+    </h1>
+    <div class="flex items-center gap-4 text-xs text-slate-400 mt-4 pb-6 border-b border-white/10">
+      <span>Actualizado: Noviembre 2026</span>
+      <span>•</span>
+      <span>Lectura: 4 min</span>
+      <span>•</span>
+      <span>Código Sustantivo del Trabajo (Art. 306)</span>
+    </div>
+  </div>
+
+  <div class="glass-card rounded-3xl p-8 sm:p-12 space-y-8 text-slate-300 text-sm sm:text-base leading-relaxed">
+    
+    <section class="space-y-3">
+      <h2 class="text-2xl font-bold text-white">1. ¿Qué es la prima de servicios y a quién le corresponde?</h2>
+      <p>
+        La prima de servicios es una prestación social obligatoria a la que tienen derecho todos los trabajadores vinculados mediante contrato de trabajo dependiente en Colombia (término fijo, indefinido, obra o labor, trabajadores domésticos y conductores familiares).
+      </p>
+      <p>
+        Corresponde a <strong>un mes de salario por cada año laborado</strong>, el cual se divide y paga en dos momentos clave del año:
+      </p>
+      <ul class="list-disc pl-5 space-y-1.5 text-slate-300">
+        <li><strong>Primera mitad:</strong> Máximo hasta el 30 de junio.</li>
+        <li><strong>Segunda mitad (Prima Navideña):</strong> Máximo hasta el <strong>20 de diciembre</strong>.</li>
+      </ul>
+    </section>
+
+    <section class="space-y-3">
+      <h2 class="text-2xl font-bold text-white">2. La fórmula legal oficial del Código Sustantivo del Trabajo</h2>
+      <p>
+        Para liquidar la prima de servicios de manera exacta se utiliza la siguiente fórmula matemática:
+      </p>
+      <div class="p-5 rounded-2xl bg-slate-900 border border-emerald-500/30 text-center font-mono text-base sm:text-lg text-emerald-400">
+        Valor Prima = (Salario Base Mensual + Auxilio de Transporte) × Días Trabajados ÷ 360
+      </div>
+      <p>
+        <strong>Ejemplo con el Salario Mínimo:</strong> Si un trabajador devenga 1 SMMLV ($1.423.500) y recibe Auxilio de Transporte ($177.000), su base de cálculo es de $1.600.500. Al haber trabajado el semestre completo (180 días de julio a diciembre), su prima será:
+      </p>
+      <p class="font-bold text-white">
+        $1.600.500 × 180 ÷ 360 = $800.250 COP netos.
+      </p>
+    </section>
+
+    <section class="space-y-3">
+      <h2 class="text-2xl font-bold text-white">3. ¿El auxilio de transporte se suma para la prima?</h2>
+      <p>
+        <strong>Sí.</strong> Por expresa disposición legal, aunque el auxilio de transporte no es factor de salario para aportes de pensión y salud, <em>sí se debe sumar obligatoriamente</em> a la base para calcular las cesantías y la prima de servicios de todos los trabajadores que ganen hasta 2 Salarios Mínimos Mensuales Legales Vigentes (SMMLV).
+      </p>
+    </section>
+
+    <section class="space-y-3">
+      <h2 class="text-2xl font-bold text-white">4. ¿Qué pasa si una empresa no paga la prima antes del 20 de diciembre?</h2>
+      <p>
+        El incumplimiento en el plazo legal genera la <strong>indemnización moratoria</strong> establecida en el artículo 65 del Código Sustantivo del Trabajo, equivalente a un día de salario por cada día de retraso en el pago, además de multas impuestas por el Ministerio del Trabajo que pueden alcanzar hasta 5.000 salarios mínimos.
+      </p>
+    </section>
+
+    <div class="mt-8 p-6 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-center">
+      <h3 class="text-lg font-bold text-white">¿Quieres calcular tu prima en 2 segundos?</h3>
+      <p class="text-slate-300 text-xs mt-1 mb-4">Usa nuestro simulador interactivo gratuito y comparte el resultado por WhatsApp.</p>
+      <a href="/prima" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white font-bold text-xs transition-all shadow-lg shadow-emerald-500/20">
+        <span>Ir a la Calculadora de Prima</span>
+        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
+    </div>
+
+  </div>
+</article>
+
+<%- include('../partials/footer') %>

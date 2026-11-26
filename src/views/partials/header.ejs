@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+  <meta name="description" content="<%= description %>">
+  <link rel="canonical" href="<%= siteUrl %><%= currentPath %>">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="<%= title %>">
+  <meta property="og:description" content="<%= description %>">
+  <meta property="og:url" content="<%= siteUrl %><%= currentPath %>">
+  <meta property="og:type" content="website">
+
+  <!-- Google Site Verification & AdSense -->
+  <meta name="google-site-verification" content="google2da70f2c922f196f.html">
+  <% if (adsenseId) { %>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=<%= adsenseId %>" crossorigin="anonymous"></script>
+  <% } %>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              emerald: '#10b981',
+              cyan: '#06b6d4',
+              dark: '#07090e',
+              card: '#0f172a'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Motor de Cálculos Laborales -->
+  <script src="/js/calculators.js"></script>
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .glass-card {
+      background: rgba(15, 23, 42, 0.75);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .cyber-grid {
+      background-image: radial-gradient(rgba(16, 185, 129, 0.07) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+  </style>
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='25' fill='%2310b981'/><text y='65' x='50' text-anchor='middle' font-size='55' fill='white' font-family='sans-serif' font-weight='bold'>$</text></svg>">
+</head>
+<body class="bg-[#07090e] text-slate-100 cyber-grid relative min-h-screen flex flex-col">
+
+  <!-- Header / Navigation -->
+  <nav class="sticky top-0 z-50 w-full border-b border-white/10 bg-[#07090e]/90 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Logo -->
+      <a href="/" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-tr from-emerald-500 to-teal-600 flex items-center justify-center font-black text-2xl text-white shadow-lg shadow-emerald-500/25 group-hover:scale-105 transition-transform">
+          💼
+        </div>
+        <div>
+          <span class="text-2xl font-black tracking-tight text-white">Salario<span class="text-emerald-400">Play</span></span>
+          <span class="block text-[10px] uppercase font-bold tracking-widest text-slate-400">Calculadora Laboral Colombia</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="/prima" class="hover:text-emerald-400 transition-colors flex items-center gap-1.5">
+          <span>🎁 Prima de Servicios</span>
+          <span class="text-[10px] bg-red-500/20 text-red-400 border border-red-500/30 px-1.5 py-0.5 rounded-full font-bold">Diciembre</span>
+        </a>
+        <a href="/salario-neto" class="hover:text-emerald-400 transition-colors">Salario Neto</a>
+        <a href="/liquidacion" class="hover:text-emerald-400 transition-colors">Liquidación</a>
+        <a href="/#guias" class="hover:text-emerald-400 transition-colors">Guías Laborales</a>
+      </div>
+
+      <!-- Red Oficial AppzPlay -->
+      <div class="hidden sm:flex items-center gap-3">
+        <a href="https://dolar.appzplay.online" target="_blank" rel="noopener" class="flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full bg-slate-800/80 border border-white/10 text-emerald-400 hover:border-emerald-500/40 transition-all">
+          <span>💵 Dólar en Vivo</span>
+        </a>
+        <a href="https://appzplay.online" target="_blank" rel="noopener" class="flex items-center gap-1 text-xs font-semibold px-3 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 hover:bg-cyan-500/20 transition-all">
+          <span>⚡ AppzPlay Hub</span>
+        </a>
+      </div>
+
+      <!-- Mobile Button -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg bg-slate-800 border border-white/10 text-slate-200">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden border-b border-white/10 bg-[#090d16] px-6 py-5 space-y-3">
+      <a href="/prima" class="block py-2 text-slate-200 hover:text-emerald-400 font-semibold">🎁 Prima de Servicios (Diciembre)</a>
+      <a href="/salario-neto" class="block py-2 text-slate-200 hover:text-emerald-400">💵 Salario Neto y Deducciones</a>
+      <a href="/liquidacion" class="block py-2 text-slate-200 hover:text-emerald-400">📑 Liquidación de Contrato</a>
+      <a href="/#guias" class="block py-2 text-slate-200 hover:text-emerald-400">📚 Guías y Normativa CST</a>
+      <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+        <a href="https://dolar.appzplay.online" target="_blank" class="w-full text-center py-2 rounded-lg bg-emerald-500/20 text-emerald-400 font-semibold text-xs">Dólar TRM en Vivo</a>
+        <a href="https://appzplay.online" target="_blank" class="w-full text-center py-2 rounded-lg bg-cyan-500/20 text-cyan-400 font-semibold text-xs">Ecosistema AppzPlay</a>
+      </div>
+    </div>
+  </nav>

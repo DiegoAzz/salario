@@ -1,0 +1,471 @@
+<%- include('partials/header') %>
+
+<!-- HERO -->
+<section class="py-10 sm:py-14 text-center relative overflow-hidden">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold mb-5">
+      <span>🇨🇴</span> Suite Integral de Nómina & Consultorio Laboral Colombia
+    </div>
+    
+    <h1 class="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
+      Todo de Nómina en Colombia: <br>
+      <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400">
+        Primas, Horas Extras, Independientes e IA Laboral
+      </span>
+    </h1>
+    
+    <p class="mt-4 text-slate-300 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
+      Calcula tu <strong>Prima Navideña</strong>, <strong>Horas Extras con recargos</strong>, <strong>Liquidación</strong>, <strong>Planilla PILA para Independientes</strong> o haz cualquier consulta a nuestro <strong>Asesor Laboral en vivo</strong>.
+    </p>
+
+    <!-- Selector de Año -->
+    <div class="mt-6 inline-flex items-center gap-1.5 p-1 rounded-xl bg-slate-900 border border-white/10 text-xs font-semibold">
+      <span class="text-slate-400 px-3">Parámetros Ley:</span>
+      <button onclick="setYearTab(2025)" id="btn-year-2025" class="px-3.5 py-1.5 rounded-lg bg-emerald-500 text-white font-bold transition-all shadow-md shadow-emerald-500/20">
+        2025 Oficial
+      </button>
+      <button onclick="setYearTab(2026)" id="btn-year-2026" class="px-3.5 py-1.5 rounded-lg text-slate-400 hover:text-white transition-all">
+        2026 Proyectado
+      </button>
+      <button onclick="setYearTab(2024)" id="btn-year-2024" class="px-3.5 py-1.5 rounded-lg text-slate-400 hover:text-white transition-all">
+        2024
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN APP CONTAINER -->
+<main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+  
+  <div class="glass-card rounded-3xl p-5 sm:p-10 shadow-2xl border-white/10">
+    
+    <!-- 5 TABS SWITCHER -->
+    <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 p-1.5 rounded-2xl bg-slate-900/90 border border-white/5 mb-8">
+      <button onclick="switchTab('prima')" id="tab-btn-prima" class="py-3 px-2 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 bg-emerald-500 text-white shadow-lg shadow-emerald-500/20 transition-all">
+        <span>🎁</span>
+        <span>Prima Diciembre</span>
+      </button>
+      <button onclick="switchTab('extras')" id="tab-btn-extras" class="py-3 px-2 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 text-slate-400 hover:text-white transition-all">
+        <span>⏱️</span>
+        <span>Horas Extras</span>
+      </button>
+      <button onclick="switchTab('independiente')" id="tab-btn-independiente" class="py-3 px-2 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 text-slate-400 hover:text-white transition-all">
+        <span>👔</span>
+        <span>Independientes</span>
+      </button>
+      <button onclick="switchTab('liquidacion')" id="tab-btn-liquidacion" class="py-3 px-2 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 text-slate-400 hover:text-white transition-all">
+        <span>📑</span>
+        <span>Liquidación</span>
+      </button>
+      <button onclick="switchTab('asesor')" id="tab-btn-asesor" class="col-span-2 sm:col-span-1 py-3 px-2 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 text-cyan-400 bg-cyan-950/40 border border-cyan-500/30 hover:text-white transition-all">
+        <span>🤖</span>
+        <span>Consultorio IA</span>
+      </button>
+    </div>
+
+    <!-- ==================== TAB 1: PRIMA ==================== -->
+    <div id="tab-content-prima" class="space-y-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+        <div class="space-y-5">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
+              Salario Básico Mensual (COP)
+            </label>
+            <div class="relative">
+              <span class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 font-bold">$</span>
+              <input type="text" id="prima-salario" value="1.423.500" class="w-full pl-9 pr-4 py-3.5 rounded-xl bg-slate-900 border border-white/10 text-white font-bold text-lg focus:outline-none focus:border-emerald-500">
+            </div>
+            <div class="flex flex-wrap gap-2 mt-2.5">
+              <button onclick="setSalarioPrima(1423500)" class="text-[11px] px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700">1 SMMLV</button>
+              <button onclick="setSalarioPrima(2000000)" class="text-[11px] px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700">$ 2M</button>
+              <button onclick="setSalarioPrima(3500000)" class="text-[11px] px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700">$ 3.5M</button>
+              <button onclick="setSalarioPrima(5000000)" class="text-[11px] px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700">$ 5M</button>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label class="text-xs font-bold uppercase tracking-wider text-slate-300">Días Trabajados en el Semestre (Julio - Dic)</label>
+              <span id="prima-dias-label" class="text-xs font-bold text-emerald-400">180 días (Semestre completo)</span>
+            </div>
+            <input type="range" id="prima-dias-range" min="1" max="180" value="180" class="w-full accent-emerald-500 h-2 bg-slate-800 rounded-lg cursor-pointer">
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-900/60 border border-white/5 flex items-center justify-between">
+            <div>
+              <div class="text-xs font-bold text-white">Auxilio de Transporte Incluido</div>
+              <div class="text-[11px] text-slate-400">Por ley si ganas hasta 2 SMMLV (<span id="prima-limite-auxilio">$ 2.847.000</span>)</div>
+            </div>
+            <input type="checkbox" id="prima-auxilio-check" checked class="accent-emerald-500 w-5 h-5 cursor-pointer">
+          </div>
+        </div>
+
+        <!-- Result Card -->
+        <div class="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-emerald-950/40 via-slate-900 to-slate-950 border border-emerald-500/30 flex flex-col justify-between shadow-xl">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">Tu Prima Estimada</span>
+              <span class="text-[11px] text-slate-400 bg-slate-800 px-2 py-0.5 rounded">Antes del 20 de Dic</span>
+            </div>
+            <div class="mt-4">
+              <div id="res-prima-total" class="text-3xl sm:text-4xl font-black text-white">$ 800.250 COP</div>
+              <p class="text-xs text-slate-400 mt-1">Fórmula CST: (Salario + Auxilio) × Días ÷ 360</p>
+            </div>
+            <div class="mt-6 pt-6 border-t border-white/10 space-y-2 text-xs">
+              <div class="flex justify-between text-slate-300"><span>Salario Base:</span><span id="res-prima-base" class="font-bold text-white">$ 1.423.500</span></div>
+              <div class="flex justify-between text-slate-300"><span>Auxilio Transporte:</span><span id="res-prima-aux" class="font-bold text-emerald-400">+$ 177.000</span></div>
+              <div class="flex justify-between text-slate-300"><span>Días liquidados:</span><span id="res-prima-dias" class="font-bold text-white">180 días</span></div>
+            </div>
+          </div>
+          <div class="mt-8">
+            <button onclick="shareWhatsAppPrima()" class="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-green-600 text-white font-bold text-xs flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/25 transition-transform hover:scale-[1.02]">
+              <i data-lucide="share-2" class="w-4 h-4"></i>
+              <span>Compartir cálculo por WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== TAB 2: HORAS EXTRAS & NÓMINA ==================== -->
+    <div id="tab-content-extras" class="hidden space-y-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+        <div class="space-y-4">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Salario Base Mensual</label>
+            <input type="text" id="extras-salario" value="1.423.500" class="w-full p-3 rounded-xl bg-slate-900 border border-white/10 text-white font-bold text-base focus:outline-none focus:border-emerald-500">
+            <div class="text-[11px] text-slate-400 mt-1">Valor hora ordinaria estimada: <strong id="res-hora-ordinaria" class="text-white">$ 6.189 COP</strong> (230 hrs/mes)</div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 pt-2">
+            <div>
+              <label class="block text-[11px] font-bold text-slate-300 mb-1">Extra Diurna (+25%)</label>
+              <input type="number" id="input-hed" min="0" value="0" placeholder="0 hrs" class="w-full p-2.5 rounded-lg bg-slate-900 border border-white/10 text-white font-bold text-sm">
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-slate-300 mb-1">Extra Nocturna (+75%)</label>
+              <input type="number" id="input-hen" min="0" value="0" placeholder="0 hrs" class="w-full p-2.5 rounded-lg bg-slate-900 border border-white/10 text-white font-bold text-sm">
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-slate-300 mb-1">Recargo Nocturno (+35%)</label>
+              <input type="number" id="input-rn" min="0" value="0" placeholder="0 hrs" class="w-full p-2.5 rounded-lg bg-slate-900 border border-white/10 text-white font-bold text-sm">
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-slate-300 mb-1">Recargo Dominical (+75%)</label>
+              <input type="number" id="input-rdd" min="0" value="0" placeholder="0 hrs" class="w-full p-2.5 rounded-lg bg-slate-900 border border-white/10 text-white font-bold text-sm">
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-slate-300 mb-1">Extra Dominical Diurna (+100%)</label>
+              <input type="number" id="input-hedd" min="0" value="0" placeholder="0 hrs" class="w-full p-2.5 rounded-lg bg-slate-900 border border-white/10 text-white font-bold text-sm">
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-slate-300 mb-1">Extra Dominical Noct. (+150%)</label>
+              <input type="number" id="input-hedn" min="0" value="0" placeholder="0 hrs" class="w-full p-2.5 rounded-lg bg-slate-900 border border-white/10 text-white font-bold text-sm">
+            </div>
+          </div>
+        </div>
+
+        <!-- Result Card Extras -->
+        <div class="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-teal-950/40 via-slate-900 to-slate-950 border border-teal-500/30 flex flex-col justify-between shadow-xl">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-teal-400">Total Devengado del Mes</span>
+            <div id="res-total-devengado" class="text-3xl sm:text-4xl font-black text-white mt-2">$ 1.423.500 COP</div>
+            <div class="text-sm font-bold text-emerald-400 mt-1">Ganancia por horas extras: <span id="res-total-extras">$ 0 COP</span></div>
+            
+            <div class="mt-5 pt-5 border-t border-white/10 space-y-2 text-xs text-slate-300">
+              <div class="flex justify-between"><span>Salario Base:</span><span id="res-extras-base" class="font-bold text-white">$ 1.423.500</span></div>
+              <div class="flex justify-between text-rose-400"><span>Deducción Salud (4%):</span><span id="res-extras-salud" class="font-bold">-$ 56.940</span></div>
+              <div class="flex justify-between text-rose-400"><span>Deducción Pensión (4%):</span><span id="res-extras-pension" class="font-bold">-$ 56.940</span></div>
+              <div class="flex justify-between text-emerald-400"><span>Auxilio Transporte:</span><span id="res-extras-aux" class="font-bold">+$ 177.000</span></div>
+              <div class="flex justify-between pt-2 border-t border-white/5 text-sm font-extrabold text-white">
+                <span>Neto a Bolsillo:</span><span id="res-extras-neto" class="text-teal-400">$ 1.486.620</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== TAB 3: INDEPENDIENTES (PILA) ==================== -->
+    <div id="tab-content-independiente" class="hidden space-y-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+        <div class="space-y-4">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Honorarios Mensuales de tu Contrato (Brutos)</label>
+            <input type="text" id="indep-honorarios" value="3.500.000" class="w-full p-3.5 rounded-xl bg-slate-900 border border-white/10 text-white font-bold text-lg focus:outline-none focus:border-amber-500">
+            <div class="flex flex-wrap gap-2 mt-2">
+              <button onclick="setHonorarios(2000000)" class="text-[11px] px-2.5 py-1 rounded bg-slate-800 text-slate-300">$ 2M</button>
+              <button onclick="setHonorarios(3500000)" class="text-[11px] px-2.5 py-1 rounded bg-slate-800 text-slate-300">$ 3.5M</button>
+              <button onclick="setHonorarios(5000000)" class="text-[11px] px-2.5 py-1 rounded bg-slate-800 text-slate-300">$ 5M</button>
+              <button onclick="setHonorarios(8000000)" class="text-[11px] px-2.5 py-1 rounded bg-slate-800 text-slate-300">$ 8M</button>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1">Nivel de Riesgo ARL</label>
+            <select id="indep-riesgo-arl" class="w-full p-3 rounded-xl bg-slate-900 border border-white/10 text-white text-xs font-semibold focus:outline-none">
+              <option value="1">Clase I (0.522%) - Administrativos, oficina, consultores</option>
+              <option value="2">Clase II (1.044%) - Comercio, laboratorios, algunos técnicos</option>
+              <option value="3">Clase III (2.436%) - Manufactura, brigadistas, talleres</option>
+              <option value="4">Clase IV (4.350%) - Transporte, conductores, estiba</option>
+              <option value="5">Clase V (6.960%) - Construcción, minería, trabajos en altura</option>
+            </select>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-slate-900/60 border border-white/5 text-xs text-slate-400 space-y-1">
+            <div class="font-bold text-white">Regla legal del IBC en Colombia:</div>
+            <div>• Cotizas sobre el <strong>40% de tus ingresos brutos</strong> (IBC).</div>
+            <div>• Salud obligatoria: <strong>12.5%</strong> del IBC.</div>
+            <div>• Pensión obligatoria: <strong>16.0%</strong> del IBC.</div>
+          </div>
+        </div>
+
+        <!-- Result Card Independiente -->
+        <div class="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-amber-950/40 via-slate-900 to-slate-950 border border-amber-500/30 flex flex-col justify-between shadow-xl">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Neto Libre en tu Bolsillo</span>
+            <div id="res-indep-neto" class="text-3xl sm:text-4xl font-black text-white mt-2">$ 3.093.892 COP</div>
+            <div class="text-sm font-bold text-rose-400 mt-1">Total a pagar en Planilla PILA: <span id="res-indep-pila">$ 406.108 COP</span></div>
+            
+            <div class="mt-5 pt-5 border-t border-white/10 space-y-2 text-xs text-slate-300">
+              <div class="flex justify-between"><span>Base Cotización (IBC 40%):</span><span id="res-indep-ibc" class="font-bold text-white">$ 1.423.500</span></div>
+              <div class="flex justify-between text-rose-400"><span>Aporte Salud (12.5%):</span><span id="res-indep-salud" class="font-bold">-$ 177.938</span></div>
+              <div class="flex justify-between text-rose-400"><span>Aporte Pensión (16%):</span><span id="res-indep-pension" class="font-bold">-$ 227.760</span></div>
+              <div class="flex justify-between text-rose-400"><span>Aporte ARL:</span><span id="res-indep-arl" class="font-bold">-$ 7.431</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== TAB 4: LIQUIDACIÓN ==================== -->
+    <div id="tab-content-liquidacion" class="hidden space-y-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+        <div class="space-y-4">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Último Salario Devengado</label>
+            <input type="text" id="liq-salario" value="1.423.500" class="w-full p-3 rounded-xl bg-slate-900 border border-white/10 text-white font-bold text-base focus:outline-none focus:border-purple-500">
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1">Días Año (Cesantías)</label>
+              <input type="number" id="liq-dias-ano" value="360" max="360" min="1" class="w-full p-2.5 rounded-xl bg-slate-900 border border-white/10 text-white font-bold text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1">Días Semestre (Prima)</label>
+              <input type="number" id="liq-dias-semestre" value="180" max="180" min="1" class="w-full p-2.5 rounded-xl bg-slate-900 border border-white/10 text-white font-bold text-sm">
+            </div>
+          </div>
+        </div>
+
+        <div class="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-purple-950/40 via-slate-900 to-slate-950 border border-purple-500/30 flex flex-col justify-between shadow-xl">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-purple-400">Total Liquidación Estimada</span>
+            <div id="res-liq-total" class="text-3xl sm:text-4xl font-black text-white mt-2">$ 2.479.925 COP</div>
+            <div class="mt-5 pt-5 border-t border-white/10 space-y-2 text-xs text-slate-300">
+              <div class="flex justify-between"><span>📦 Cesantías:</span><span id="res-liq-cesantias" class="font-bold text-white">$ 1.600.500</span></div>
+              <div class="flex justify-between"><span>📈 Intereses Cesantías (12%):</span><span id="res-liq-intereses" class="font-bold text-emerald-400">$ 192.060</span></div>
+              <div class="flex justify-between"><span>🎁 Prima Proporcional:</span><span id="res-liq-prima" class="font-bold text-white">$ 800.250</span></div>
+              <div class="flex justify-between"><span>🏖️ Vacaciones:</span><span id="res-liq-vacaciones" class="font-bold text-cyan-300">$ 711.750</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== TAB 5: ASESOR LABORAL IA (PREGUNTA LO QUE SEA) ==================== -->
+    <div id="tab-content-asesor" class="hidden space-y-6">
+      <div class="max-w-3xl mx-auto space-y-6">
+        <div class="text-center">
+          <span class="text-cyan-400 text-xs font-bold uppercase tracking-widest">Consultorio Laboral Interactivo</span>
+          <h2 class="text-2xl font-black text-white mt-1">Pregúntale al Asesor de Leyes Laborales</h2>
+          <p class="text-slate-400 text-xs mt-1">Escribe cualquier duda sobre tu contrato, despidos, prima, horas extras o derechos en Colombia.</p>
+        </div>
+
+        <div class="relative">
+          <input type="text" id="input-pregunta-ia" placeholder="Ej: ¿Si gano 2 millones y trabajo un domingo cuánto me pagan? o ¿me pueden despedir con incapacidad?" class="w-full pl-5 pr-28 py-4 rounded-2xl bg-slate-900 border border-cyan-500/40 text-white text-sm focus:outline-none focus:border-cyan-400 shadow-xl shadow-cyan-500/10">
+          <button onclick="consultarIA()" class="absolute right-2 top-1/2 -translate-y-1/2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-bold text-xs flex items-center gap-1.5 transition-all">
+            <span>Consultar</span>
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+
+        <!-- Preguntas Rápidas de Ejemplo -->
+        <div class="flex flex-wrap items-center justify-center gap-2 text-xs">
+          <span class="text-slate-500">Prueba preguntar:</span>
+          <button onclick="preguntarRapido('¿Cuánto pagan por trabajar un domingo?')" class="px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300 border border-white/5">¿Cuánto pagan un domingo?</button>
+          <button onclick="preguntarRapido('¿Me pueden despedir con incapacidad médica?')" class="px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300 border border-white/5">¿Despido con incapacidad?</button>
+          <button onclick="preguntarRapido('¿Me pueden descontar de la prima si falto?')" class="px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300 border border-white/5">¿Descuentos a la prima?</button>
+          <button onclick="preguntarRapido('¿Cuánto paga un contrato por prestación de servicios en salud y pensión?')" class="px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300 border border-white/5">¿Seguridad social independientes?</button>
+        </div>
+
+        <!-- Respuesta del Asesor Card -->
+        <div id="box-respuesta-ia" class="p-6 sm:p-8 rounded-2xl bg-slate-900/90 border border-cyan-500/30 space-y-4 shadow-2xl">
+          <div class="flex items-center gap-2 text-xs font-bold text-cyan-400">
+            <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+            <span>Respuesta Oficial CST:</span>
+            <span id="ia-articulo" class="text-slate-400 font-normal ml-auto text-[11px]">Artículo 179 del CST</span>
+          </div>
+
+          <div id="ia-texto-respuesta" class="text-slate-200 text-sm leading-relaxed whitespace-pre-line">
+            Escribe tu consulta en la barra de arriba o haz clic en alguna de las preguntas de ejemplo para obtener la respuesta legal de inmediato.
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+<%- include('partials/footer') %>
+
+<!-- SCRIPTS DE NÓMINA COMPLETA & ASESOR IA -->
+<script>
+  let lastPrimaData = {};
+
+  function setYearTab(y) {
+    SalarioEngine.setYear(y);
+    [2024, 2025, 2026].forEach(yr => {
+      const el = document.getElementById(`btn-year-${yr}`);
+      if (yr === y) el.className = "px-3.5 py-1.5 rounded-lg bg-emerald-500 text-white font-bold transition-all shadow-md shadow-emerald-500/20";
+      else el.className = "px-3.5 py-1.5 rounded-lg text-slate-400 hover:text-white transition-all";
+    });
+    recalcularTodo();
+  }
+
+  function switchTab(tab) {
+    ['prima', 'extras', 'independiente', 'liquidacion', 'asesor'].forEach(t => {
+      const btn = document.getElementById(`tab-btn-${t}`);
+      const content = document.getElementById(`tab-content-${t}`);
+      if (t === tab) {
+        btn.className = "py-3 px-2 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 bg-emerald-500 text-white shadow-lg shadow-emerald-500/20 transition-all";
+        content.classList.remove('hidden');
+      } else {
+        btn.className = "py-3 px-2 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 text-slate-400 hover:text-white transition-all";
+        content.classList.add('hidden');
+      }
+    });
+  }
+
+  function setSalarioPrima(val) {
+    document.getElementById('prima-salario').value = new Intl.NumberFormat('es-CO').format(val);
+    recalcularPrima();
+  }
+
+  function setHonorarios(val) {
+    document.getElementById('indep-honorarios').value = new Intl.NumberFormat('es-CO').format(val);
+    recalcularIndep();
+  }
+
+  function recalcularPrima() {
+    const rawSal = document.getElementById('prima-salario').value;
+    const dias = document.getElementById('prima-dias-range').value;
+    const checkAux = document.getElementById('prima-auxilio-check').checked;
+
+    document.getElementById('prima-dias-label').textContent = dias == 180 ? '180 días (Semestre completo)' : `${dias} días laborados`;
+
+    const res = SalarioEngine.calcularPrima(rawSal, dias, checkAux);
+    lastPrimaData = res;
+
+    document.getElementById('res-prima-total').textContent = SalarioEngine.formatCOP(res.valorPrima);
+    document.getElementById('res-prima-base').textContent = SalarioEngine.formatCOP(res.salarioBase);
+    document.getElementById('res-prima-aux').textContent = res.auxilioTransporte > 0 ? `+${SalarioEngine.formatCOP(res.auxilioTransporte)}` : 'No aplica ($0)';
+    document.getElementById('res-prima-dias').textContent = `${res.diasTrabajados} días`;
+  }
+
+  function recalcularExtras() {
+    const sal = document.getElementById('extras-salario').value;
+    const hed = document.getElementById('input-hed').value;
+    const hen = document.getElementById('input-hen').value;
+    const rn = document.getElementById('input-rn').value;
+    const rdd = document.getElementById('input-rdd').value;
+    const hedd = document.getElementById('input-hedd').value;
+    const hedn = document.getElementById('input-hedn').value;
+
+    const res = SalarioEngine.calcularHorasExtras(sal, { hed, hen, rn, rdd, hedd, hedn });
+    document.getElementById('res-hora-ordinaria').textContent = SalarioEngine.formatCOP(res.valorHoraOrdinaria);
+    document.getElementById('res-total-extras').textContent = SalarioEngine.formatCOP(res.totalExtras);
+    document.getElementById('res-total-devengado').textContent = SalarioEngine.formatCOP(res.totalDevengadoConExtras);
+
+    // Calcular deducciones de seguridad social sobre el devengado con extras
+    const neto = SalarioEngine.calcularSalarioNeto(res.salarioBase, res.totalExtras);
+    document.getElementById('res-extras-base').textContent = SalarioEngine.formatCOP(res.salarioBase);
+    document.getElementById('res-extras-salud').textContent = `-${SalarioEngine.formatCOP(neto.descSalud)}`;
+    document.getElementById('res-extras-pension').textContent = `-${SalarioEngine.formatCOP(neto.descPension)}`;
+    document.getElementById('res-extras-aux').textContent = neto.auxilioTransporte > 0 ? `+${SalarioEngine.formatCOP(neto.auxilioTransporte)}` : 'No aplica ($0)';
+    document.getElementById('res-extras-neto').textContent = SalarioEngine.formatCOP(neto.netoMensual);
+  }
+
+  function recalcularIndep() {
+    const raw = document.getElementById('indep-honorarios').value;
+    const riesgo = document.getElementById('indep-riesgo-arl').value;
+    const res = SalarioEngine.calcularIndependiente(raw, riesgo);
+
+    document.getElementById('res-indep-neto').textContent = SalarioEngine.formatCOP(res.netoBolsillo);
+    document.getElementById('res-indep-pila').textContent = SalarioEngine.formatCOP(res.totalPila);
+    document.getElementById('res-indep-ibc').textContent = SalarioEngine.formatCOP(res.ibc);
+    document.getElementById('res-indep-salud').textContent = `-${SalarioEngine.formatCOP(res.aporteSalud)}`;
+    document.getElementById('res-indep-pension').textContent = `-${SalarioEngine.formatCOP(res.aportePension)}`;
+    document.getElementById('res-indep-arl').textContent = `-${SalarioEngine.formatCOP(res.aporteArl)}`;
+  }
+
+  function recalcularLiq() {
+    const rawSal = document.getElementById('liq-salario').value;
+    const diasAno = document.getElementById('liq-dias-ano').value;
+    const diasSem = document.getElementById('liq-dias-semestre').value;
+    const res = SalarioEngine.calcularLiquidacion(rawSal, diasAno, diasSem);
+
+    document.getElementById('res-liq-total').textContent = SalarioEngine.formatCOP(res.totalLiquidacion);
+    document.getElementById('res-liq-cesantias').textContent = SalarioEngine.formatCOP(res.cesantias);
+    document.getElementById('res-liq-intereses').textContent = SalarioEngine.formatCOP(res.interesesCesantias);
+    document.getElementById('res-liq-prima').textContent = SalarioEngine.formatCOP(res.prima);
+    document.getElementById('res-liq-vacaciones').textContent = SalarioEngine.formatCOP(res.vacaciones);
+  }
+
+  function consultarIA() {
+    const q = document.getElementById('input-pregunta-ia').value;
+    const res = SalarioEngine.consultarAsesorIA(q);
+    document.getElementById('ia-articulo').textContent = res.articulo || 'Norma Laboral CST';
+    document.getElementById('ia-texto-respuesta').textContent = res.respuesta;
+  }
+
+  function preguntarRapido(texto) {
+    document.getElementById('input-pregunta-ia').value = texto;
+    consultarIA();
+  }
+
+  function recalcularTodo() {
+    recalcularPrima();
+    recalcularExtras();
+    recalcularIndep();
+    recalcularLiq();
+  }
+
+  function shareWhatsAppPrima() {
+    SalarioEngine.compartirResultadoWhatsApp('prima', lastPrimaData);
+  }
+
+  // Event Listeners
+  document.getElementById('prima-salario').addEventListener('input', recalcularPrima);
+  document.getElementById('prima-dias-range').addEventListener('input', recalcularPrima);
+  document.getElementById('prima-auxilio-check').addEventListener('change', recalcularPrima);
+
+  document.getElementById('extras-salario').addEventListener('input', recalcularExtras);
+  ['hed', 'hen', 'rn', 'rdd', 'hedd', 'hedn'].forEach(id => {
+    document.getElementById(`input-${id}`).addEventListener('input', recalcularExtras);
+  });
+
+  document.getElementById('indep-honorarios').addEventListener('input', recalcularIndep);
+  document.getElementById('indep-riesgo-arl').addEventListener('change', recalcularIndep);
+
+  document.getElementById('liq-salario').addEventListener('input', recalcularLiq);
+  document.getElementById('liq-dias-ano').addEventListener('input', recalcularLiq);
+  document.getElementById('liq-dias-semestre').addEventListener('input', recalcularLiq);
+
+  document.getElementById('input-pregunta-ia').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') consultarIA();
+  });
+
+  recalcularTodo();
+</script>
