@@ -62,6 +62,14 @@ app.get('/salario-neto', (req, res) => {
   });
 });
 
+// 5. Módulo Educativo: Nómina, Salario y Derechos Laborales
+app.get('/educacion', (req, res) => {
+  res.render('educacion', {
+    title: 'Educación Laboral Colombia — Qué es Nómina, Salario e Infografías Explicativas',
+    description: 'Aprende qué es una nómina, qué constituye salario, las 4 fechas clave del calendario laboral de Colombia e infografías para entender tu colilla de pago.'
+  });
+});
+
 // 5. Guías Editoriales de Alto Valor (Para Google AdSense y SEO)
 app.get('/guias/como-calcular-prima-diciembre', (req, res) => {
   res.render('guias/como-calcular-prima-diciembre', {

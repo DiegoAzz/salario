@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgCal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="cardG1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="cardG2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="cardG3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="cardG4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="420" rx="20" fill="url(#bgCal)" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="50" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="20" font-weight="900">🗓️ CALENDARIO OBLIGATORIO DE PRESTACIONES EN COLOMBIA</text>
+  <text x="40" y="75" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Fechas fijadas por la Ley laboral colombiana (CST y Ley 50 de 1990)</text>
+
+  <!-- Step 1: Enero 31 -->
+  <g transform="translate(40, 105)">
+    <rect width="160" height="270" rx="14" fill="#0f172a" stroke="#0284c7" stroke-width="1.5"/>
+    <rect width="160" height="45" rx="12" fill="url(#cardG1)"/>
+    <text x="80" y="28" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">31 DE ENERO</text>
+    
+    <text x="80" y="90" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="28" text-anchor="middle">📈</text>
+    <text x="80" y="125" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">Intereses de</text>
+    <text x="80" y="142" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">Cesantías (12%)</text>
+    
+    <text x="15" y="180" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" width="130">
+      Se paga en dinero DIRECTO a tu cuenta de nómina. Corresponde al 12% anual del saldo acumulado.
+    </text>
+    <rect x="15" y="240" width="130" height="20" rx="6" fill="#0284c7" fill-opacity="0.2"/>
+    <text x="80" y="254" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">A tu bolsillo</text>
+  </g>
+
+  <!-- Step 2: Febrero 14 -->
+  <g transform="translate(225, 105)">
+    <rect width="160" height="270" rx="14" fill="#0f172a" stroke="#8b5cf6" stroke-width="1.5"/>
+    <rect width="160" height="45" rx="12" fill="url(#cardG2)"/>
+    <text x="80" y="28" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">14 DE FEBRERO</text>
+    
+    <text x="80" y="90" fill="#c084fc" font-family="system-ui, sans-serif" font-size="28" text-anchor="middle">🏦</text>
+    <text x="80" y="125" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">Consignación</text>
+    <text x="80" y="142" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">Cesantías</text>
+    
+    <text x="15" y="180" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">
+      Equivale a 1 mes de salario por año. La empresa lo consigna a tu fondo (Porvenir, FNA, Protección).
+    </text>
+    <rect x="15" y="240" width="130" height="20" rx="6" fill="#8b5cf6" fill-opacity="0.2"/>
+    <text x="80" y="254" fill="#c084fc" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Al Fondo</text>
+  </g>
+
+  <!-- Step 3: Junio 30 -->
+  <g transform="translate(410, 105)">
+    <rect width="160" height="270" rx="14" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+    <rect width="160" height="45" rx="12" fill="url(#cardG3)"/>
+    <text x="80" y="28" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">30 DE JUNIO</text>
+    
+    <text x="80" y="90" fill="#34d399" font-family="system-ui, sans-serif" font-size="28" text-anchor="middle">☀️</text>
+    <text x="80" y="125" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">Prima Mitad</text>
+    <text x="80" y="142" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">de Año</text>
+    
+    <text x="15" y="180" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">
+      Pago de 15 días de salario por el semestre de enero a junio. Incluye auxilio de transporte.
+    </text>
+    <rect x="15" y="240" width="130" height="20" rx="6" fill="#10b981" fill-opacity="0.2"/>
+    <text x="80" y="254" fill="#34d399" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">A tu bolsillo</text>
+  </g>
+
+  <!-- Step 4: Diciembre 20 -->
+  <g transform="translate(595, 105)">
+    <rect width="160" height="270" rx="14" fill="#0f172a" stroke="#f43f5e" stroke-width="1.5"/>
+    <rect width="160" height="45" rx="12" fill="url(#cardG4)"/>
+    <text x="80" y="28" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">20 DE DICIEMBRE</text>
+    
+    <text x="80" y="90" fill="#fb7185" font-family="system-ui, sans-serif" font-size="28" text-anchor="middle">🎄</text>
+    <text x="80" y="125" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">Prima Navideña</text>
+    <text x="80" y="142" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">(2do Semestre)</text>
+    
+    <text x="15" y="180" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">
+      Pago de 15 días de salario por el semestre julio a diciembre. No pagar a tiempo da multa de 1 día de sueldo por día de retraso.
+    </text>
+    <rect x="15" y="240" width="130" height="20" rx="6" fill="#f43f5e" fill-opacity="0.2"/>
+    <text x="80" y="254" fill="#fb7185" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">A tu bolsillo</text>
+  </g>
+</svg>

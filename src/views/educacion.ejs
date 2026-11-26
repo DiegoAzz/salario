@@ -1,0 +1,189 @@
+<%- include('partials/header') %>
+
+<!-- HERO EDUCATIVO -->
+<section class="py-12 sm:py-16 text-center relative overflow-hidden">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold mb-5">
+      <span>📚</span> Centro de Educación Laboral y Nómina de Colombia
+    </div>
+    
+    <h1 class="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
+      Aprende Todo sobre Nómina, Salario <br class="hidden sm:inline">
+      <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400">
+        y Derechos Laborales en Colombia
+      </span>
+    </h1>
+    
+    <p class="mt-4 text-slate-300 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
+      Guía didáctica con infografías explicativas, conceptos legales explicados en lenguaje sencillo y cómo leer tu desprendible de pago sin enredos.
+    </p>
+
+    <div class="mt-8 flex flex-wrap justify-center gap-3 text-xs font-semibold">
+      <a href="#anatomia" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-200 border border-white/10 hover:border-emerald-500/50">1. Anatomía de la Nómina</a>
+      <a href="#salario" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-200 border border-white/10 hover:border-emerald-500/50">2. Qué es Salario</a>
+      <a href="#calendario" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-200 border border-white/10 hover:border-emerald-500/50">3. Calendario Anual</a>
+      <a href="#deducciones" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-200 border border-white/10 hover:border-emerald-500/50">4. Descuentos de Ley</a>
+      <a href="#desprendible" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-200 border border-white/10 hover:border-emerald-500/50">5. Cómo leer tu colilla</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTENIDO EDUCATIVO -->
+<main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 space-y-16">
+
+  <!-- SECCIÓN 1: INFOGRAFÍA ANATOMÍA DE LA NÓMINA -->
+  <section id="anatomia" class="glass-card rounded-3xl p-6 sm:p-10 border-white/10 shadow-2xl space-y-6">
+    <div class="flex items-center gap-3">
+      <span class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 font-black flex items-center justify-center text-lg">1</span>
+      <div>
+        <h2 class="text-2xl font-bold text-white">¿Qué es una Nómina y cómo se compone?</h2>
+        <p class="text-slate-400 text-xs">El documento legal que certifica tus ingresos y descuentos quincenales o mensuales.</p>
+      </div>
+    </div>
+
+    <p class="text-slate-300 text-sm leading-relaxed">
+      La nómina en Colombia es la relación contable y legal que un empleador realiza para detallar el pago de sueldos a sus colaboradores. Se divide en dos grandes columnas: lo que <strong>sumas (Devengado)</strong> y lo que <strong>te descuentan por ley (Deducciones)</strong>. La diferencia entre ambos es tu <strong>Salario Neto</strong>.
+    </p>
+
+    <!-- Imagen Infográfica Interactiva -->
+    <div class="rounded-2xl overflow-hidden border border-emerald-500/30 shadow-2xl bg-slate-950 p-2">
+      <img src="/img/infografia-anatomia-nomina.svg" alt="Infografía de la anatomía de una nómina en Colombia" class="w-full h-auto rounded-xl">
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4 text-xs">
+      <div class="p-4 rounded-xl bg-emerald-950/20 border border-emerald-500/20 space-y-2">
+        <h3 class="font-bold text-emerald-400 text-sm">➕ El Total Devengado incluye:</h3>
+        <p class="text-slate-300">• <strong>Salario básico:</strong> La suma fija pactada en tu contrato.</p>
+        <p class="text-slate-300">• <strong>Auxilio de transporte:</strong> Subsidio obligatorio si devengas hasta 2 SMMLV.</p>
+        <p class="text-slate-300">• <strong>Horas extras y recargos:</strong> Trabajo después de tu jornada ordinaria o en festivos.</p>
+        <p class="text-slate-300">• <strong>Comisiones:</strong> Pagos variables por ventas o rendimiento.</p>
+      </div>
+
+      <div class="p-4 rounded-xl bg-rose-950/20 border border-rose-500/20 space-y-2">
+        <h3 class="font-bold text-rose-400 text-sm">➖ El Total Deducido incluye:</h3>
+        <p class="text-slate-300">• <strong>Salud (4%):</strong> Aporte del empleado para la EPS.</p>
+        <p class="text-slate-300">• <strong>Pensión (4%):</strong> Aporte del empleado a Colpensiones o Fondo Privado.</p>
+        <p class="text-slate-300">• <strong>Fondo de Solidaridad (1%-2%):</strong> Solo si tu salario supera 4 SMMLV.</p>
+        <p class="text-slate-300">• <strong>Retenciones / Préstamos:</strong> Libranzas o cuotas sindicales expresamente autorizadas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 2: CALENDARIO ANUAL DE PRESTACIONES -->
+  <section id="calendario" class="glass-card rounded-3xl p-6 sm:p-10 border-white/10 shadow-2xl space-y-6">
+    <div class="flex items-center gap-3">
+      <span class="w-10 h-10 rounded-xl bg-purple-500/20 text-purple-400 font-black flex items-center justify-center text-lg">2</span>
+      <div>
+        <h2 class="text-2xl font-bold text-white">Las 4 Fechas Clave del Año Laboral en Colombia</h2>
+        <p class="text-slate-400 text-xs">Cuándo te pagan la prima, cesantías e intereses según el Código de Trabajo.</p>
+      </div>
+    </div>
+
+    <!-- Imagen Infográfica Calendario -->
+    <div class="rounded-2xl overflow-hidden border border-purple-500/30 shadow-2xl bg-slate-950 p-2">
+      <img src="/img/infografia-calendario-prestaciones.svg" alt="Infografía del calendario de prestaciones laborales en Colombia" class="w-full h-auto rounded-xl">
+    </div>
+
+    <div class="space-y-4 text-sm text-slate-300 leading-relaxed pt-2">
+      <p>
+        En Colombia, la ley laboral protege al trabajador distribuyendo el pago de prestaciones a lo largo del año para incentivar el ahorro y garantizar liquidez en temporadas de gastos escolares y navideños:
+      </p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+        <div class="p-4 rounded-xl bg-slate-900 border border-white/5 space-y-1.5">
+          <strong class="text-white block text-sm">💡 Intereses de Cesantías (12% anual):</strong>
+          <p class="text-slate-400">Se pagan directamente a tu cuenta de nómina a más tardar el 31 de enero. Son tuyos para gastar libremente.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-900 border border-white/5 space-y-1.5">
+          <strong class="text-white block text-sm">🏦 Cesantías (1 mes por año):</strong>
+          <p class="text-slate-400">La empresa las consigna antes del 14 de febrero a tu Fondo (Porvenir, Protección, FNA) para vivienda, estudio o desempleo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 3: ¿QUÉ ES SALARIO Y QUÉ NO? -->
+  <section id="salario" class="glass-card rounded-3xl p-6 sm:p-10 border-white/10 shadow-2xl space-y-6">
+    <div class="flex items-center gap-3">
+      <span class="w-10 h-10 rounded-xl bg-cyan-500/20 text-cyan-400 font-black flex items-center justify-center text-lg">3</span>
+      <div>
+        <h2 class="text-2xl font-bold text-white">¿Qué constituye Salario y qué pagos NO son salario?</h2>
+        <p class="text-slate-400 text-xs">Artículos 127 y 128 del Código Sustantivo del Trabajo (CST).</p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-xs sm:text-sm">
+      <div class="p-5 rounded-2xl bg-slate-900 border border-emerald-500/20 space-y-3">
+        <span class="px-2.5 py-1 rounded bg-emerald-500/10 text-emerald-400 font-bold uppercase text-[10px]">Constituye Salario (Suma a prestaciones)</span>
+        <h3 class="font-bold text-white text-base">Todo lo que remunera directamente tu servicio</h3>
+        <p class="text-slate-300">• El sueldo básico fijo ordinario.</p>
+        <p class="text-slate-300">• Primas extralegales habituales.</p>
+        <p class="text-slate-300">• Sobresueldos, bonificaciones habituales y comisiones sobre ventas.</p>
+        <p class="text-slate-300">• Valor del trabajo suplementario (horas extras y recargos nocturnos/festivos).</p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-slate-900 border border-amber-500/20 space-y-3">
+        <span class="px-2.5 py-1 rounded bg-amber-500/10 text-amber-400 font-bold uppercase text-[10px]">NO Constituye Salario</span>
+        <h3 class="font-bold text-white text-base">Pagos para desempeñar tus funciones o mera liberalidad</h3>
+        <p class="text-slate-300">• Viáticos accidentales de transporte y alojamiento.</p>
+        <p class="text-slate-300">• Medios de trabajo (computador corporativo, celular de la empresa, gasolina).</p>
+        <p class="text-slate-300">• Auxilios de alimentación acordados expresamente por escrito como no salariales (con límite del 40% según la Ley 1393).</p>
+        <p class="text-slate-300">• Propinas entregadas por clientes (Art. 131 CST).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 4: CÓMO LEER TU DESPRENDIBLE DE PAGO -->
+  <section id="desprendible" class="glass-card rounded-3xl p-6 sm:p-10 border-white/10 shadow-2xl space-y-6">
+    <div class="flex items-center gap-3">
+      <span class="w-10 h-10 rounded-xl bg-teal-500/20 text-teal-400 font-black flex items-center justify-center text-lg">4</span>
+      <div>
+        <h2 class="text-2xl font-bold text-white">Paso a Paso: Cómo revisar tu colilla de pago quincenal</h2>
+        <p class="text-slate-400 text-xs">Los 4 puntos que debes auditar cada quincena antes de firmar.</p>
+      </div>
+    </div>
+
+    <div class="space-y-4 text-xs sm:text-sm text-slate-300">
+      <div class="p-4 rounded-xl bg-slate-900 border border-white/5 flex gap-4 items-start">
+        <span class="font-black text-emerald-400 text-lg">1.</span>
+        <div>
+          <strong class="text-white block text-sm">Verifica los días liquidados:</strong>
+          Si trabajaste la quincena completa, deben aparecer <strong>15 días</strong> (o 30 días si el pago es mensual). En meses de 31 o 28 días, por norma contable laboral en Colombia todos los meses se calculan con 30 días.
+        </div>
+      </div>
+
+      <div class="p-4 rounded-xl bg-slate-900 border border-white/5 flex gap-4 items-start">
+        <span class="font-black text-emerald-400 text-lg">2.</span>
+        <div>
+          <strong class="text-white block text-sm">Comprueba los descuentos de Salud y Pensión:</strong>
+          Multiplica tu salario básico por 0.04 (4%). Ese es el valor exacto que te deben descontar. El auxilio de transporte <strong>NUNCA</strong> debe tener descuento de salud ni pensión.
+        </div>
+      </div>
+
+      <div class="p-4 rounded-xl bg-slate-900 border border-white/5 flex gap-4 items-start">
+        <span class="font-black text-emerald-400 text-lg">3.</span>
+        <div>
+          <strong class="text-white block text-sm">Revisa las horas extras reportadas:</strong>
+          Asegúrate de que las horas que laboraste en la noche o en festivos correspondan al factor de ley (+25% diurna, +75% nocturna o dominical).
+        </div>
+      </div>
+
+      <div class="p-4 rounded-xl bg-slate-900 border border-white/5 flex gap-4 items-start">
+        <span class="font-black text-emerald-400 text-lg">4.</span>
+        <div>
+          <strong class="text-white block text-sm">Nómina Electrónica ante la DIAN:</strong>
+          Toda empresa formal en Colombia está obligada a transmitir tu nómina a la DIAN. Puedes solicitar tu Código Único de Documento de Nómina Electrónica (CUNE) para validar que tus aportes de pensión y cesantías se estén reportando de verdad.
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-8 text-center pt-4">
+      <a href="/" class="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white font-bold text-sm shadow-xl shadow-emerald-500/25 transition-transform hover:scale-105">
+        <i data-lucide="calculator" class="w-4 h-4"></i>
+        <span>Calcular mi Nómina y Salario Neto Ahora</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<%- include('partials/footer') %>

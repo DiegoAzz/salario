@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="devG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="dedG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <linearGradient id="netG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" rx="24" fill="url(#bgG)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Title Badge -->
+  <rect x="40" y="30" width="720" height="60" rx="14" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="60" y="68" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="20" font-weight="bold">📑 ANATOMÍA DE UNA NÓMINA EN COLOMBIA</text>
+  <text x="560" y="66" fill="#10b981" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">CÓDIGO SUSTANTIVO DEL TRABAJO</text>
+
+  <!-- Left Block: DEVENGADOS -->
+  <g transform="translate(40, 110)">
+    <rect width="345" height="240" rx="16" fill="#064e3b" fill-opacity="0.25" stroke="#059669" stroke-width="1.5"/>
+    <rect width="345" height="42" rx="14" fill="url(#devG)"/>
+    <text x="20" y="27" fill="#ffffff" font-family="system-ui, sans-serif" font-size="14" font-weight="bold">➕ 1. TOTAL DEVENGADO (Ingresos)</text>
+    
+    <text x="20" y="75" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="13" font-weight="600">• Salario Básico Mensual</text>
+    <text x="20" y="95" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Sueldo fijo pactado en contrato laboral</text>
+
+    <text x="20" y="125" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="13" font-weight="600">• Auxilio de Transporte</text>
+    <text x="20" y="145" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Obligatorio por ley si devengas hasta 2 SMMLV</text>
+
+    <text x="20" y="175" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="13" font-weight="600">• Horas Extras & Recargos</text>
+    <text x="20" y="195" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Nocturnas (35%), extras diurnas (25%), dominicales (75%)</text>
+
+    <text x="20" y="222" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="13" font-weight="600">• Comisiones y Bonificaciones</text>
+  </g>
+
+  <!-- Right Block: DEDUCCIONES -->
+  <g transform="translate(415, 110)">
+    <rect width="345" height="240" rx="16" fill="#881337" fill-opacity="0.25" stroke="#e11d48" stroke-width="1.5"/>
+    <rect width="345" height="42" rx="14" fill="url(#dedG)"/>
+    <text x="20" y="27" fill="#ffffff" font-family="system-ui, sans-serif" font-size="14" font-weight="bold">➖ 2. TOTAL DEDUCCIONES (Descuentos)</text>
+    
+    <text x="20" y="75" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="13" font-weight="600">• Aporte Salud Empleado (4%)</text>
+    <text x="20" y="95" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Deducción legal sobre el salario base</text>
+
+    <text x="20" y="125" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="13" font-weight="600">• Aporte Pensión Empleado (4%)</text>
+    <text x="20" y="145" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Colpensiones o Fondos Privados (Protección, Porvenir)</text>
+
+    <text x="20" y="175" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="13" font-weight="600">• Fondo Solidaridad Pensional (1% al 2%)</text>
+    <text x="20" y="195" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Solo aplica si devengas más de 4 SMMLV</text>
+
+    <text x="20" y="222" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="13" font-weight="600">• Retenciones / Libranzas autorizadas</text>
+  </g>
+
+  <!-- Bottom Block: NETO A PAGAR -->
+  <g transform="translate(40, 375)">
+    <rect width="720" height="95" rx="18" fill="url(#netG)" stroke="#38bdf8" stroke-width="2"/>
+    <text x="30" y="42" fill="#082f49" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" letter-spacing="1">FÓRMULA MATEMÁTICA DEFINITIVA</text>
+    <text x="30" y="72" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="900">SALARIO NETO = TOTAL DEVENGADO − TOTAL DEDUCCIONES</text>
+    <text x="560" y="58" fill="#082f49" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">DINERO REAL</text>
+    <text x="545" y="76" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="bold">EN TU CUENTA</text>
+  </g>
+</svg>
